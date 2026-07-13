@@ -3,17 +3,13 @@ import './App.css';
 
 function App() {
 
-  let r = 'react';
-    let rn = 'react native';
-    const el = (
-      <div>
-        Create web & mobile apps <br/>
-        using {r} & {rn}
-      </div>
-    )
-  return (
-    el
-  );
+  const divStyle = {
+    color: 'red',
+    backgroundColor: 'powderblue',
+    fontSize: 'large',
+  }
+
+  return <div style={divStyle}>Create web & mobile apps </div>
 }
 
 export default App;
